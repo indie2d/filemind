@@ -59,4 +59,4 @@ We may update this privacy policy from time to time. Any changes will be posted 
 
 ## 10. Contact
 
-If you have questions about this privacy policy, contact us at: cyntratech@gmail.com
+If you have questions about this privacy policy, contact us at: zuardyan2024@gmail.com
